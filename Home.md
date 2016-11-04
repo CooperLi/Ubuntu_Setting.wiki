@@ -1,4 +1,4 @@
-Welcome to the ubuntu14.04-GTX1060-cuda8.0-opencv2.4.13-cmake2.8.12.2 wiki!
+Welcome to the Ubuntu Deep Learning System Environment Setting wiki!
 
 ## Requirement
 - [Ubuntu gnome (14.04LTS)](https://wiki.ubuntu.com/UbuntuGNOME/GetUbuntuGNOME/LTS)
