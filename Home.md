@@ -36,7 +36,7 @@ Welcome to the ubuntu14.04-GTX1060-cuda8.0-opencv2.4.13-cmake2.8.12.2 wiki!
 - `sudo dpkg -i xxx.deb`
 - reboot
 - check if installed
-  - 
+  - `nvidia-smi`
 
 ## Qt
 - `chmod +x xxx.run`
@@ -63,17 +63,21 @@ Welcome to the ubuntu14.04-GTX1060-cuda8.0-opencv2.4.13-cmake2.8.12.2 wiki!
  error: ‘NppiGraphcutState’ does not name a type
 `
 edit the graphcuts.cpp file
+
 change the 
-`#include "precomp.hpp"
+```
+#include "precomp.hpp"
 #if !defined (HAVE_CUDA) || defined (CUDA_DISABLER)
-`
+````
 to 
-`#include "precomp.hpp"
+```
+#include "precomp.hpp"
 #if !defined (HAVE_CUDA) || defined (CUDA_DISABLER)  || (CUDART_VERSION >= 8000)
-`
+```
 2. other
-`modules/gpu/src/nvidia/core/NCVPixelOperations.hpp(51): error: a storage class is not allowed in an explicit specialization
-`
+```
+modules/gpu/src/nvidia/core/NCVPixelOperations.hpp(51): error: a storage class is not allowed in an explicit specialization
+```
 
 edit the NCVPixelOperations.hpp
 
