@@ -59,9 +59,11 @@ Welcome to the ubuntu14.04-GTX1060-cuda8.0-opencv2.4.13-cmake2.8.12.2 wiki!
 
 ## Error solve
 1.CUDA version is too high
-`error: ‘NppiGraphcutState’ has not been declared
- error: ‘NppiGraphcutState’ does not name a type
-`
+
+```
+error: ‘NppiGraphcutState’ has not been declared
+error: ‘NppiGraphcutState’ does not name a type
+```
 edit the graphcuts.cpp file
 
 change the 
