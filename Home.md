@@ -90,11 +90,8 @@ edit the NCVPixelOperations.hpp
 
 ```
 sudo add-apt-repository ppa:webupd8team/java
-
 sudo apt-get update
-
 sudo apt-get install oracle-java8-installer
-
 sudo apt-get install oracle-java8-set-default
 ```
 
@@ -102,12 +99,18 @@ sudo apt-get install oracle-java8-set-default
 
 ```
 sudo add-apt-repository ppa:hzwhuang/ss-qt5
-
 sudo apt-get update
-
 sudo apt-get install shadowsocks-qt5
 ```
 
 - SwitchOmega
   - install: https://github.com/FelisCatus/SwitchyOmega/releases/
   - online rules: https://raw.githubusercontent.com/gfwlist/gfwlist/master/gfwlist.txt
+
+- Numix theme
+
+```
+sudo add-apt-repository ppa:numix/ppa
+sudo apt-get update
+sudo apt-get install numix-gtk-theme numix-icon-theme
+```
