@@ -12,12 +12,12 @@ Welcome to the ubuntu14.04-GTX1060-cuda8.0-opencv2.4.13-cmake2.8.12.2 wiki!
   - sudo vi /etc/default/grub
   - Find the line: `GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"`
   - add `nomodeset` after splash
-  - sudo update-grub
+  - `sudo update-grub`
 
 2. change the source of ubuntu
   - `http://mirrors.ustc.edu.cn/ubuntu`
 
-3. `sudo apt-get update
+3. `sudo apt-get update`
 
 4. install libraries
   - `sudo apt-get -y remove ffmpeg x264 libx264-dev`
