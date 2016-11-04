@@ -58,7 +58,7 @@ Welcome to the ubuntu14.04-GTX1060-cuda8.0-opencv2.4.13-cmake2.8.12.2 wiki!
   - source /etc/profile
 
 ## Error solve
-1.CUDA version is too high
+- CUDA version is too high
 
 ```
 error: ‘NppiGraphcutState’ has not been declared
@@ -77,7 +77,7 @@ to
 #if !defined (HAVE_CUDA) || defined (CUDA_DISABLER)  || (CUDART_VERSION >= 8000)
 ```
 
-2. other
+- other
 
 ```
 modules/gpu/src/nvidia/core/NCVPixelOperations.hpp(51): error: a storage class is not allowed in an explicit specialization
