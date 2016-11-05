@@ -58,9 +58,8 @@ Welcome to the Ubuntu Deep Learning System Environment Setting wiki!
   - `vi /etc/profile `
   - add `this` to the last line: `export  PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib/pkgconfig`
   - source /etc/profile
-
-## Error solve
-- CUDA version is too high
+- Error solve
+  - CUDA version is too high
 
 ```
 error: ‘NppiGraphcutState’ has not been declared
@@ -79,7 +78,7 @@ to
 #if !defined (HAVE_CUDA) || defined (CUDA_DISABLER)  || (CUDART_VERSION >= 8000)
 ```
 
-- other
+  - other
 
 ```
 modules/gpu/src/nvidia/core/NCVPixelOperations.hpp(51): error: a storage class is not allowed in an explicit specialization
