@@ -34,6 +34,8 @@ Welcome to the Ubuntu Deep Learning System Environment Setting wiki!
 
 ## cuda
 - `sudo dpkg -i xxx.deb`
+- `sudo apt-get update`
+- `sudo apt-get install cuda`
 - reboot
 - check if installed
   - `nvidia-smi`
