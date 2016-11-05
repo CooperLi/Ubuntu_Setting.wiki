@@ -123,3 +123,16 @@ sudo apt-get install numix-gtk-theme numix-icon-theme
 ```
 sudo apt-get install nautilus-open-terminal
 ```
+
+- NumberLock
+```
+sudo apt-get install numlockx
+sudo vim /etc/gdm/Init/Default
+```
+add `this` before `exit 0`
+
+```
+if [ -x /usr/bin/numlockx ]; then
+numlockx on
+fi
+```
