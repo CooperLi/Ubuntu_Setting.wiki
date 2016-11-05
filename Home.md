@@ -55,7 +55,7 @@ Welcome to the Ubuntu Deep Learning System Environment Setting wiki!
 - add the lib path
   - `sudo sh -c 'echo "/usr/local/lib" > /etc/ld.so.conf.d/opencv.conf' `
   - `sudo ldconfig`
-  - `vi /etc/profile `
+  - `sudo vi /etc/profile `
   - add `this` to the last line: `export  PKG_CONFIG_PATH=$PKG_CONFIG_PATH:/usr/local/lib/pkgconfig`
   - source /etc/profile
 - Error solve
