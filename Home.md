@@ -11,7 +11,7 @@ Welcome to the Ubuntu Deep Learning System Environment Setting wiki!
 1. change the grub to suit the monitor(make sure there will no black screen when we installed gpu driver)
   - sudo vi /etc/default/grub
   - Find the line: `GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"`
-  - add `nomodeset` after splash
+  - add `nomodeset` after `splash`
   - `sudo update-grub`
 
 2. change the source of ubuntu
