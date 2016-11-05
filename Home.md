@@ -8,7 +8,7 @@ Welcome to the Ubuntu Deep Learning System Environment Setting wiki!
 - cmake 
 
 ## Preparation
-1. change the grub to suit the monitor(make sure there will no black screen when we installed gpu driver)
+1. change the grub to suit the monitor(make sure there will no black screen when we install GPU driver)
   - sudo vi /etc/default/grub
   - Find the line: `GRUB_CMDLINE_LINUX_DEFAULT="quiet splash"`
   - add `nomodeset` after `splash`
