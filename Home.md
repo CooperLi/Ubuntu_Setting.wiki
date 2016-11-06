@@ -136,3 +136,10 @@ if [ -x /usr/bin/numlockx ]; then
 numlockx on
 fi
 ```
+
+- keyboard-configuration
+
+```
+sudo dpkg-reconfigure keyboard-configuration
+```
+for my keyboard, i just pick 104 keys
