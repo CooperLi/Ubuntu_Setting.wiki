@@ -143,3 +143,9 @@ fi
 sudo dpkg-reconfigure keyboard-configuration
 ```
 for my keyboard, i just pick 104 keys
+
+- Input Error
+
+```
+ibus-daemon -drx
+```
