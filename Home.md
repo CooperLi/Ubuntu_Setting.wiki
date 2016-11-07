@@ -151,4 +151,5 @@ ibus-daemon -drx
 ```
 
 - Matlab opengl
+
 `alias matlab=matlab -softwareopengl`
