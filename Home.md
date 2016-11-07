@@ -149,3 +149,6 @@ for my keyboard, i just pick 104 keys
 ```
 ibus-daemon -drx
 ```
+
+- Matlab opengl
+`alias matlab=matlab -softwareopengl`
