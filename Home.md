@@ -125,11 +125,13 @@ sudo apt-get install nautilus-open-terminal
 ```
 
 - NumberLock
+
 ```
 sudo apt-get install numlockx
 sudo vim /etc/gdm/Init/Default
 ```
-add `this` before `exit 0`
+
+add `following` before `exit 0`
 
 ```
 if [ -x /usr/bin/numlockx ]; then
@@ -139,16 +141,13 @@ fi
 
 - keyboard-configuration
 
-```
-sudo dpkg-reconfigure keyboard-configuration
-```
+`sudo dpkg-reconfigure keyboard-configuration`
+
 for my keyboard, i just pick 104 keys
 
 - Input Error
 
-```
-ibus-daemon -drx
-```
+`ibus-daemon -drx`
 
 - Matlab opengl
 
